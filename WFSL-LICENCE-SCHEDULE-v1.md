@@ -1,250 +1,164 @@
-WFSL LICENCE SCHEDULE v1
+\# WFSL Licence Schedule v1
 
 
 
-This Licence Schedule forms part of the WFSL Gold Licence v1 and must be read in conjunction with it.
+This document defines the specific WFSL software covered by an issued licence.
 
+It is authoritative when referenced by a WFSL Licence ID.
 
 
-No rights are granted outside this schedule.
 
+This schedule is append-only per licence issue.
 
 
-1\. Licence Holder
 
+---
 
 
-Organisation Name:
 
-\[Legal entity name]
+\## Issuer
 
 
 
-Registered Address:
+Wynergy Fibre Solutions Ltd  
 
-\[Address]
+Company Number: 16082183  
 
+Registered in England and Wales
 
 
-Company Number:
 
-\[If applicable]
+---
 
 
 
-Authorised Contact:
+\## Licence Reference
 
-\[Name, role, email]
 
 
+\- Licence ID: WFSL-GOLD-2026-001
 
-2\. Licence Details
+\- Licence Tier: WFSL Gold
 
+\- Licence Holder: \[TBC]
 
+\- Issue Date: \[TBC]
 
-Licence ID:
+\- Term: 12 months from issue date
 
-WFSL-GOLD-\[YYYY]-\[SEQUENCE]
 
 
+---
 
-Licence Tier:
 
-WFSL Gold
 
+\## Licensed Software Components
 
 
-Licence Start Date:
 
-\[DD Month YYYY]
+The following WFSL software components are included under this licence:
 
 
 
-Licence End Date:
+\### Core Governance \& Verification
 
-\[DD Month YYYY]
 
 
+\- WFSL ProofGate CLI  
 
-Term:
+&nbsp; Coordination interface for deterministic evidence, admission, and verification workflows.
 
-12 months
 
 
+\- WFSL Evidence Guard  
 
-3\. Licensed WFSL Software
+&nbsp; Deterministic, cryptographically verifiable evidence generation component.
 
 
 
-The following WFSL software components are licensed under this agreement:
+\- WFSL Repo Guard  
 
+&nbsp; Repository governance inspection and compliance evaluation tool.
 
 
-WFSL ProofGate CLI
 
+\- WFSL Shell Guard  
 
+&nbsp; Controlled execution boundary enforcing deterministic and auditable command execution.
 
-WFSL Evidence Guard
 
 
+\- WFSL Verify  
 
-WFSL Repo Guard
+&nbsp; Independent verification tooling for WFSL evidence and trust outputs.
 
 
 
-WFSL Shell Guard
+---
 
 
 
-WFSL Verify
+\## Exclusions
 
 
 
-WFSL Shared Verifier
+This licence does \*\*not\*\* include:
 
 
 
-WFSL Route Sentinel
+\- Experimental repositories
 
+\- Prototypes or alpha systems
 
+\- Internal-only WFSL tooling
 
-WFSL File Guard
+\- Any repository not explicitly listed above
 
 
 
-WFSL Admission Guard
+Future components require a revised schedule.
 
 
 
-WFSL Cloudflare Guard
+---
 
 
 
-Only the repositories explicitly listed above are covered.
+\## Usage Constraints
 
 
 
-4\. Permitted Deployment Scope
+\- Internal organisational use only
 
+\- No redistribution, resale, or sublicensing
 
+\- No offering as a third-party service
 
-The Licence Holder may deploy the software:
+\- Licence holder bears responsibility for verification and use decisions
 
 
 
-Internally within their organisation
+---
 
 
 
-On owned or controlled infrastructure
+\## Schedule Governance
 
 
 
-For governance, verification, compliance, and operational assurance
+\- This schedule is valid only when paired with an ACTIVE licence entry
 
+\- Changes require issuance of a new schedule version
 
+\- Historical schedules must not be modified
 
-Third-party use, resale, or SaaS exposure is not permitted.
 
 
+---
 
-5\. Evidence and Verification Scope
 
 
+End of Licence Schedule.
 
-Evidence generated remains the responsibility of the Licence Holder
 
-
-
-WFSL provides tooling, not attestations
-
-
-
-Verification must be independently performed by the Licence Holder
-
-
-
-6\. Restrictions
-
-
-
-The Licence Holder must not:
-
-
-
-Redistribute source or binaries
-
-
-
-Offer WFSL software as a commercial service
-
-
-
-Remove provenance, licence, or verification markers
-
-
-
-Misrepresent WFSL software outputs
-
-
-
-7\. Commercial Terms
-
-
-
-Licence Fee:
-
-£\[amount] GBP
-
-
-
-Payment Status:
-
-\[Pending / Paid]
-
-
-
-Invoice Reference:
-
-\[If applicable]
-
-
-
-8\. Issuance Confirmation
-
-
-
-This Licence Schedule is valid only when:
-
-
-
-Issued by Wynergy Fibre Solutions Ltd
-
-
-
-Accompanied by a valid Licence ID
-
-
-
-Associated with a completed payment (if applicable)
-
-
-
-9\. Sign-off
-
-
-
-For Wynergy Fibre Solutions Ltd
-
-
-
-Name:
-
-Title:
-
-Date:
-
-
-
-End of Licence Schedule
 
