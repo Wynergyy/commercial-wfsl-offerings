@@ -1,252 +1,129 @@
-\# WFSL Commercial — Offerings
+# WFSL Commercial Software Offerings
 
+## Executive Statement
 
+Wynergy Fibre Solutions Ltd (WFSL) is a UK-based software company delivering deterministic, evidence-backed governance, verification, and control software.
 
-\## Purpose
+WFSL software is designed for organisations that require provable integrity, audit-grade outputs, and controlled execution across infrastructure, engineering, and compliance-critical environments.
 
-
-
-This repository defines the \*\*commercial offerings posture\*\* for Wynergy Fibre Solutions Ltd (WFSL).
-
-
-
-It exists to describe what WFSL offers commercially, the boundaries of those offers,
-
-and the conditions under which delivery is considered in scope.
-
-
-
-This repository is \*\*descriptive\*\*. It is not a contract, quotation, or marketing artefact.
-
-
+This repository defines how WFSL software is commercially licensed and acquired.
 
 ---
 
+## What WFSL Provides
 
+WFSL delivers software that enforces and verifies:
 
-\## Separation from Governance
+- Deterministic execution
+- Evidence-backed decision making
+- Cryptographic integrity
+- Explicit governance boundaries
+- Audit-ready outputs suitable for replay and inspection
 
-
-
-This repository is intentionally \*\*isolated\*\* from WFSL governance artefacts.
-
-
-
-\- Governance definitions live in kernel and sentinel repositories.
-
-\- This repository references governance but does not modify or restate it.
-
-\- No governance logic, policy enforcement, or audit claims are embedded here.
-
-
-
-Authoritative governance references:
-
-\- `kernel-governance`
-
-\- `sentinel-branch-policy`
-
-\- `sentinel-ci-baseline`
-
-\- `sentinel-inspection`
-
-\- `sentinel-disclosure`
-
-
+WFSL software is not consumer software.  
+It is engineered for professional, institutional, and regulated use.
 
 ---
 
+## Intended Customers
 
+WFSL software is intended for:
 
-\## Commercial Philosophy
+- Engineering organisations
+- Infrastructure operators
+- Telecoms and network providers
+- Compliance-driven teams
+- Audit and verification environments
+- Organisations requiring provable trust and control
 
-
-
-WFSL offerings are defined by:
-
-
-
-\- Clear scope boundaries
-
-\- Explicit exclusions
-
-\- Evidence-aware delivery
-
-\- Inspectable outcomes where applicable
-
-
-
-Offers are described conservatively.
-
-Capabilities are bounded.
-
-Assurance is not implied.
-
-
+WFSL software is not designed for casual, end-user, or unmanaged deployment.
 
 ---
 
+## Commercial Licensing Model
 
+WFSL operates a manual, controlled licensing model.
 
-\## Offer Categories
+Licensing is issued per organisation.
 
-
-
-WFSL commercial activity may include, subject to contract:
-
-
-
-\### Infrastructure Delivery
-
-\- Fibre network build and delivery support
-
-\- Workforce coordination and deployment
-
-\- Project execution under defined scopes
-
-
-
-\### Technical Services
-
-\- Systems design and implementation
-
-\- Tooling and platform build-out
-
-\- Integration and automation support
-
-
-
-\### Governance \& Assurance Support
-
-\- Documentation frameworks
-
-\- Inspection-readiness preparation
-
-\- Evidence structuring and review support
-
-
-
-Descriptions here indicate \*\*categories\*\*, not guarantees.
-
-
+There is no automated checkout, no click-through licence, and no implied grant of rights.
 
 ---
 
+## Licence Structure
 
+Each WFSL licence includes:
 
-\## Out of Scope (Global)
+- A unique Licence ID
+- Defined licence tier
+- Fixed licence term, typically 12 months
+- Scope of permitted use
+- Named organisation coverage
+- Governing law and terms
 
-
-
-Unless explicitly contracted, WFSL does NOT:
-
-
-
-\- Guarantee regulatory compliance
-
-\- Act as a certifying body
-
-\- Provide legal advice
-
-\- Assume liability beyond agreed terms
-
-\- Deliver services outside defined scope
-
-
-
-Any exception must be explicit and contractual.
-
-
+Licences are delivered as signed PDF documents.
 
 ---
 
+## GitHub and Source Code Access
 
+WFSL repositories may be publicly accessible for transparency, auditability, and technical evaluation.
 
-\## Delivery Constraints
+Access to source code does not grant commercial usage rights.
 
+Downloading, cloning, building, or inspecting WFSL software without a valid licence does not authorise production, commercial, or organisational use.
 
-
-All delivery is subject to:
-
-
-
-\- Written agreement
-
-\- Defined scope and acceptance criteria
-
-\- Availability of required inputs
-
-\- Mutual cooperation
-
-
-
-Where evidence is required, it must be defined upfront.
-
-
+This model aligns with standard enterprise and open-core licensing practices.
 
 ---
 
+## Trust and Verification Posture
 
+WFSL software emits cryptographically verifiable evidence.
 
-\## Relationship to Public Presence
+Licence status does not override verification requirements.
 
+WFSL systems are designed so that:
 
+- Outputs can be independently verified
+- Evidence can be replayed
+- Trust is not assumed
+- Claims can be challenged and audited
 
-Public-facing materials may reference this repository
-
-to describe the \*\*existence and shape\*\* of WFSL offerings.
-
-
-
-They must not:
-
-\- Quote pricing without agreement
-
-\- Imply availability without confirmation
-
-\- Override exclusions stated here
-
-
+This protects both WFSL and its customers.
 
 ---
 
+## How to Acquire a WFSL Licence
 
+To enquire about licensing:
 
-\## Audience
+1. Review the relevant WFSL repositories and documentation.
+2. Prepare a brief description of intended organisational use.
+3. Contact WFSL for a licensing discussion.
 
+Licensing is handled directly by WFSL.
 
-
-This repository is intended for:
-
-
-
-\- Prospective clients
-
-\- Commercial partners
-
-\- Internal delivery planning
-
-
-
-It is not marketing copy.
-
-
+There are no resellers at this stage.
 
 ---
 
+## Contact
 
+Wynergy Fibre Solutions Ltd 
+ 
+Licensing enquiries:
 
-\## Status
+Email: licensing@wfsl.uk
+Email: accounts@wynergy.co.uk
+Office: 5, Brayford Square, London E1 0SG
 
+---
 
+## Closing Position
 
-Active. Evolvable.
+WFSL software is engineered for environments where trust must be demonstrable, verifiable, and defensible.
 
+Licensing is deliberate by design.
 
-
-Changes may occur as offerings mature.
-
-All changes must be reviewable and intentional.
-
-
-
+If you require software that stands up to scrutiny, WFSL is built for that purpose.
