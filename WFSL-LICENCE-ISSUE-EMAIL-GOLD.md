@@ -1,226 +1,187 @@
-WFSL GOLD LICENCE – ISSUE CONFIRMATION
+\# WFSL Licence Issue Email – Gold Tier
 
 
 
-Subject: WFSL Gold Licence Issued – Licence ID WFSL-GOLD-\[YYYY-XXXX]
+This template is used to issue a WFSL Gold licence following confirmed payment.
 
+It is authoritative when referenced by Licence ID.
 
 
-Dear \[Organisation Name],
 
+---
 
 
-We confirm that a WFSL Gold Licence has been issued to your organisation under the terms agreed.
 
+\## Email Subject
 
 
-This licence authorises controlled organisational use of specified WFSL software components for governance, verification, and operational assurance purposes.
 
+WFSL Gold Licence Issued – Licence ID {{LICENCE\_ID}}
 
 
-Licence Summary
 
+---
 
 
-Licence Holder:
 
-\[Organisation legal name]
+\## Email Body
 
 
 
-Licence ID:
+Dear {{LICENCE\_HOLDER\_NAME}},
 
-WFSL-GOLD-\[YYYY-XXXX]
 
 
+This email confirms that Wynergy Fibre Solutions Ltd (“WFSL”) has issued your
 
-Licence Tier:
+\*\*WFSL Gold Licence\*\* in accordance with the agreed commercial terms.
 
-WFSL Gold
 
 
+---
 
-Term:
 
-12 months
 
+\## Licence Details
 
 
-Licence Period:
 
-\[Start date] to \[End date]
+\- Licence ID: {{LICENCE\_ID}}
 
+\- Licence Tier: WFSL Gold
 
+\- Licence Holder: {{LICENCE\_HOLDER\_ORGANISATION}}
 
-Licensed Software
+\- Issue Date: {{ISSUE\_DATE}}
 
+\- Term: 12 months from Issue Date
 
+\- Renewal: Manual renewal only
 
-This licence covers the following WFSL components:
 
 
+---
 
-WFSL ProofGate CLI
 
 
+\## Licensed Software Scope
 
-WFSL Evidence Guard
 
 
+Your licence covers the WFSL software components listed in the official
 
-WFSL Repo Guard
+\*\*WFSL Licence Schedule\*\* referenced by this Licence ID.
 
 
 
-WFSL Shell Guard
+The schedule defines the precise repositories and components authorised
 
+for use under this licence.
 
 
-WFSL Verify
 
+Any software not explicitly listed is excluded.
 
 
-WFSL Shared Verifier
 
+---
 
 
-WFSL Route Sentinel
 
+\## Access and Use
 
 
-WFSL File Guard
 
+WFSL software repositories may be publicly visible for audit and inspection.
 
+Use of the software for organisational purposes is authorised \*\*only\*\*
 
-WFSL Admission Guard
+under an active WFSL licence.
 
 
 
-WFSL Cloudflare Guard
+You are responsible for:
 
+\- Verifying evidence outputs
 
+\- Determining fitness for purpose
 
-Use of any WFSL software outside this list is not authorised under this licence.
+\- Ensuring compliance with licence terms
 
 
 
-Delivery and Access
+---
 
 
 
-WFSL software is distributed via official WFSL Git repositories.
+\## Support and Services
 
 
 
-Source access does not constitute a licence.
+This licence includes:
 
+\- Access to released software versions
 
+\- Public documentation
 
-This licence governs lawful use, not download capability.
 
 
+This licence does not include:
 
-Evidence and Verification
+\- Operational support
 
+\- Incident response
 
+\- Custom development
 
-WFSL provides deterministic tooling.
 
 
+Any additional services require a separate written agreement.
 
-WFSL does not make trust claims on behalf of licence holders.
 
 
+---
 
-All verification, deployment, and operational decisions remain the responsibility of your organisation.
 
 
+\## Records and Governance
 
-Restrictions
 
 
+This licence issuance is recorded in WFSL’s internal licence register.
 
-You may not:
+Evidence of licence validity may be requested where appropriate.
 
 
 
-Redistribute WFSL software or derivatives
+---
 
 
 
-Offer WFSL software as a service to third parties
+If you have any questions regarding your licence scope or governance terms,
 
+please contact us by reply to this email.
 
 
-Remove licence, provenance, or verification markers
 
+Regards,
 
+Wynergy Fibre Solutions Ltd  
 
-Misrepresent WFSL outputs or guarantees
+Licensing & Governance  
 
+Email: licensing@wfsl.uk
+Email: accounts@wynergy.co.uk
 
 
-Commercial Confirmation
 
+---
 
 
-Licence Fee:
 
-£\[amount] GBP
+Template status: Authoritative  
 
+Do not modify issued emails retroactively.
 
 
-Payment Status:
-
-\[Paid / Pending]
-
-
-
-This licence remains valid only while commercial terms are satisfied.
-
-
-
-Support and Contact
-
-
-
-For licensing, renewals, or governance queries:
-
-
-
-Wynergy Fibre Solutions Ltd
-
-Email: \[licensing@wynergyfibre.solutions
-
-]
-
-Reference: Licence ID WFSL-GOLD-\[YYYY-XXXX]
-
-
-
-Closing Statement
-
-
-
-WFSL software is designed for organisations that require deterministic behaviour, verifiable outputs, and governance-grade controls.
-
-
-
-Thank you for licensing WFSL.
-
-
-
-Kind regards,
-
-
-
-Wynergy Fibre Solutions Ltd
-
-Licensing \& Governance
-
-\[Authorised signatory]
-
-
-
-End of Licence Issue Email
 
