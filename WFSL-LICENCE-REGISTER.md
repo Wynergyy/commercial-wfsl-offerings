@@ -1,198 +1,68 @@
-\# WFSL Licence Register
+# WFSL Licence Register
 
+Authoritative licence issuance register for Wynergy Fibre Solutions Ltd.
 
+This document records all WFSL commercial software licences issued.
+It is append-only. Entries must never be altered or removed.
 
-Status: Authoritative  
-
-Classification: Commercial / Governance  
-
-Format: Append-only  
-
-Maintained by: Wynergy Fibre Solutions Ltd
-
-
-
-This register records all WFSL commercial licences issued by Wynergy Fibre Solutions Ltd.
-
-
-
-This document is the authoritative human-readable ledger of licence issuance.
-
-Machine-verifiable evidence is maintained separately via WFSL ProofGate tooling.
-
-
+This register is the authoritative record until superseded by a signed PDF
+or formal contract pack.
 
 ---
 
+## Issuer
 
-
-\## Governance Rules
-
-
-
-\- Entries are append-only
-
-\- No historical entry may be altered or removed
-
-\- Corrections require a new entry referencing the original
-
-\- Absence from this register means no licence exists
-
-\- Presence in this register does not override contractual terms
-
-
+Wynergy Fibre Solutions Ltd  
+Company Number: 16082183  
+Registered in England and Wales
 
 ---
 
+## Licence Register Entries
 
+### WFSL-GOLD-2026-001
 
-\## Licence Fields
+- Licence ID: WFSL-GOLD-2026-001
+- Licence Tier: WFSL Gold
+- Licence Type: Organisation
+- Licence Holder: [TBC – issued on first sale]
+- Issue Date: [TBC]
+- Term: 12 months from issue date
+- Renewal: Manual only
+- Status: RESERVED (not yet issued)
 
+#### Licensed Software Scope
+- WFSL ProofGate CLI
+- WFSL Evidence Guard
+- WFSL Repo Guard
+- WFSL Shell Guard
+- WFSL Verify
+- Additional components as explicitly listed in the Licence Schedule
 
-
-Each licence entry MUST include:
-
-
-
-\- Licence ID
-
-\- Licence Tier
-
-\- Licence Holder (legal entity)
-
-\- Licence Term
-
-\- Licence Period
-
-\- Licensed Components
-
-\- Commercial Status
-
-\- Evidence Reference (if applicable)
-
-\- Status
-
-
+#### Notes
+- Licence not yet activated
+- No payment received
+- No software rights granted until status changes to ACTIVE
 
 ---
 
+## Register Rules
 
-
-\## Licence Entries
-
-
-
-\### WFSL-GOLD-2026-0001
-
-
-
-\*\*Licence Tier:\*\*  
-
-WFSL Gold
-
-
-
-\*\*Licence Holder:\*\*  
-
-\[Reserved – Internal / Reference Entry]
-
-
-
-\*\*Licence Term:\*\*  
-
-12 months
-
-
-
-\*\*Licence Period:\*\*  
-
-2026-01-26 to 2027-01-25
-
-
-
-\*\*Licensed Components:\*\*  
-
-\- WFSL ProofGate CLI  
-
-\- WFSL Evidence Guard  
-
-\- WFSL Repo Guard  
-
-\- WFSL Shell Guard  
-
-\- WFSL Verify  
-
-\- WFSL Shared Verifier  
-
-\- WFSL Route Sentinel  
-
-\- WFSL File Guard  
-
-\- WFSL Admission Guard  
-
-\- WFSL Cloudflare Guard  
-
-
-
-\*\*Commercial Status:\*\*  
-
-Internal reference licence (non-revenue)
-
-
-
-\*\*Evidence Reference:\*\*  
-
-ProofGate ledger entries maintained per repository
-
-
-
-\*\*Status:\*\*  
-
-Active
-
-
+- Each licence ID is unique and never reused
+- Status values:
+  - RESERVED
+  - ACTIVE
+  - SUSPENDED
+  - TERMINATED
+  - EXPIRED
+- Changes are recorded by adding a new entry or status line only
+- No historical entries may be edited
 
 ---
 
+## Legal Notice
 
+Possession of WFSL software without an ACTIVE licence constitutes
+unauthorised use and a breach of licence terms.
 
-\## Notes
-
-
-
-\- Customer-identifying information is recorded only after commercial execution
-
-\- Reference and internal licences are explicitly marked
-
-\- This register is designed to scale to hundreds of licences without structural change
-
-
-
----
-
-
-
-\## Legal Statement
-
-
-
-This register is a governance artefact.
-
-
-
-It does not replace executed contracts, licence agreements, or statutory obligations.
-
-
-
-WFSL software remains subject to its governing licence terms at all times.
-
-
-
----
-
-
-
-End of Register
-
-
-
+End of register.
