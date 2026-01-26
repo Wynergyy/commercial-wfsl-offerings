@@ -330,7 +330,7 @@ Licensing enquiries:
 
 
 
-Email: licensing@wfsl.
+Email: licensing@wfsl.uk
 
 Email: accounts@wfsl.uk
 
